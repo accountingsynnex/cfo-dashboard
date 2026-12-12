@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:14:48.016313+00:00",
+  "updatedAt": "2026-12-12T15:30:42.392746+00:00",
   "items": [
     {
       "title": "THE STANDARD WEALTH. . เปิดฉาก  Tomorrowland ปลุกเศรษฐกิจไทยโตแรง #TomorrowlandThailand #Tomorrowland #เศรษฐกิจไทย #ท่องเที่ยวไทย - Facebook",
@@ -113,5 +113,6 @@
       "source": "Moovit",
       "category": "ข่าว Synnex"
     }
-  ]
+  ],
+  "staleFallback": true
 }
